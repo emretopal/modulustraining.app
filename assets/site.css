@@ -1,0 +1,98 @@
+/* modulustraining.app (WP17). Midnight, from ModulusDesign's tokens (CLAUDE.md): ground #0A0F26
+   to #04060F with the cobalt glow, text #F2F4FA, secondary #9AA3BC, detail #C6CCDE, links #A9B8FF.
+   Layout from docs/screens/TargetWebHome.dc.html and TargetWebSupport.dc.html. */
+
+@font-face { font-family: "Unbounded"; src: url("/assets/fonts/Unbounded-Variable.ttf") format("truetype"); font-weight: 200 900; font-display: swap; }
+@font-face { font-family: "Geist"; src: url("/assets/fonts/Geist-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+@font-face { font-family: "Geist"; src: url("/assets/fonts/Geist-Medium.ttf") format("truetype"); font-weight: 500; font-display: swap; }
+@font-face { font-family: "Michroma"; src: url("/assets/fonts/Michroma-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
+
+:root {
+  --text: #F2F4FA;
+  --secondary: #9AA3BC;
+  --detail: #C6CCDE;
+  --link: #A9B8FF;
+  --card: rgba(20, 28, 60, 0.72);
+  --edge: rgba(255, 255, 255, 0.10);
+  --hairline: rgba(255, 255, 255, 0.08);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+html { background: #04060F; -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: Geist, -apple-system, sans-serif; color: var(--text); font-variant-numeric: tabular-nums; }
+a { color: var(--link); }
+img { max-width: 100%; }
+
+.ground {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  container-type: inline-size;
+  background:
+    radial-gradient(70% 38% at 50% 30%, rgba(61, 91, 255, 0.38), rgba(61, 91, 255, 0) 70%),
+    linear-gradient(180deg, #0A0F26, #04060F);
+}
+
+.bar { max-width: 1120px; width: 100%; margin: 0 auto; padding: 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px; }
+.bar nav { display: flex; flex-wrap: wrap; gap: 0 24px; font-size: 15px; }
+.bar nav a { color: var(--detail); text-decoration: none; padding: 12px 0; }
+.bar nav a:hover, .bar nav a:focus-visible { color: var(--text); }
+.brand { display: flex; align-items: center; gap: 12px; color: var(--text); text-decoration: none; min-height: 44px; }
+.brand img { width: 36px; height: 36px; border-radius: 9px; }
+.brand span { font-family: Unbounded, sans-serif; font-weight: 300; font-size: 20px; }
+
+main { flex: 1; width: 100%; margin: 0 auto; }
+main.wide { max-width: 1120px; }
+main.column { max-width: 680px; padding: 40px 24px 72px; display: flex; flex-direction: column; gap: 24px; }
+
+/* Home */
+.hero { padding: 40px 24px 56px; display: flex; flex-wrap: wrap; align-items: center; gap: 48px; }
+.hero .copy { flex: 1 1 420px; min-width: 0; display: flex; flex-direction: column; gap: 20px; }
+.kicker { font-family: Michroma, sans-serif; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--link); }
+.hero h1 { margin: 0; font-family: Unbounded, sans-serif; font-weight: 200; font-size: clamp(40px, 5.2cqw, 68px); line-height: 1.08; letter-spacing: -0.01em; }
+.lead { margin: 0; max-width: 520px; font-size: 18px; line-height: 1.55; color: var(--detail); }
+.store { display: flex; flex-wrap: wrap; align-items: center; gap: 16px; margin-top: 8px; font-size: 14px; color: var(--secondary); }
+.badge { width: 160px; height: 53px; border-radius: 10px; border: 1px dashed rgba(169, 184, 255, 0.5); background: rgba(20, 28, 60, 0.6); display: flex; align-items: center; justify-content: center; font-size: 12px; color: var(--detail); }
+.small { margin: 0; font-size: 14px; line-height: 1.5; color: var(--secondary); }
+.phones { flex: 1 1 420px; min-width: 0; display: flex; justify-content: center; align-items: flex-start; gap: 3%; }
+.phones img { width: 31%; max-width: 210px; height: auto; aspect-ratio: 390 / 844; object-fit: cover; object-position: top; border-radius: 26px; border: 1px solid rgba(255, 255, 255, 0.14); box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45); }
+.cards { padding: 0 24px 72px; display: flex; flex-wrap: wrap; gap: 20px; }
+.card { flex: 1 1 280px; padding: 24px; border-radius: 24px; background: var(--card); border: 1px solid var(--edge); display: flex; flex-direction: column; gap: 8px; }
+.card h3 { margin: 0; font-family: Unbounded, sans-serif; font-weight: 300; font-size: 20px; line-height: 1.25; }
+.card p { margin: 0; font-size: 15px; line-height: 1.55; color: var(--secondary); }
+
+/* Support, and the legal pages in the same column */
+main.column h1 { margin: 0; font-family: Unbounded, sans-serif; font-weight: 300; font-size: 40px; line-height: 1.15; overflow-wrap: anywhere; hyphens: auto; }
+.faq { display: flex; flex-direction: column; }
+.faq section, .legal h2 { border-top: 1px solid var(--hairline); }
+.faq section { display: flex; flex-direction: column; gap: 8px; padding: 20px 0; }
+.faq h2, .legal h2 { margin: 0; font-family: Unbounded, sans-serif; font-weight: 300; font-size: 19px; line-height: 1.3; }
+.faq p { margin: 0; font-size: 16px; line-height: 1.6; color: var(--detail); }
+.legal { display: flex; flex-direction: column; gap: 16px; font-size: 16px; line-height: 1.6; color: var(--detail); }
+.legal h1 { margin-bottom: 8px; color: var(--text); }
+.legal h2 { padding-top: 20px; margin-top: 8px; color: var(--text); }
+.legal h3 { margin: 0; font-size: 16px; font-weight: 500; color: var(--text); }
+.legal p, .legal ul { margin: 0; }
+.legal ul { padding-left: 20px; display: flex; flex-direction: column; gap: 8px; }
+.legal strong { font-weight: 500; color: var(--text); }
+.legal code { font-family: inherit; }
+.table { overflow-x: auto; border-radius: 16px; border: 1px solid var(--edge); background: var(--card); }
+.table table { border-collapse: collapse; font-size: 14px; line-height: 1.5; min-width: 560px; }
+.table th, .table td { text-align: left; vertical-align: top; padding: 12px 14px; border-bottom: 1px solid var(--hairline); }
+.table th { font-weight: 500; color: var(--text); }
+.table tr:last-child td { border-bottom: 0; }
+.review, .draft { margin: 0; padding: 16px 18px; border-radius: 16px; border: 1px dashed var(--link); color: var(--text); font-size: 14px; line-height: 1.5; }
+
+footer { border-top: 1px solid var(--hairline); }
+footer .bar { padding-bottom: 48px; font-size: 14px; color: var(--secondary); gap: 8px 24px; }
+footer .bar nav { gap: 0 20px; font-size: 14px; }
+footer .bar nav a { color: var(--secondary); }
+
+@media (max-width: 520px) {
+  .bar { padding: 16px 20px; }
+  .hero { padding: 16px 20px 40px; gap: 32px; }
+  .cards { padding: 0 20px 56px; }
+  main.column { padding: 24px 20px 56px; }
+  main.column h1 { font-size: 32px; }
+}
