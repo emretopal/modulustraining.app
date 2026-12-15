@@ -1,6 +1,5 @@
-/* modulustraining.app (WP17). Midnight, from ModulusDesign's tokens (CLAUDE.md): ground #0A0F26
-   to #04060F with the cobalt glow, text #F2F4FA, secondary #9AA3BC, detail #C6CCDE, links #A9B8FF.
-   Layout from docs/screens/TargetWebHome.dc.html and TargetWebSupport.dc.html. */
+/* modulustraining.app. Midnight: ground #0A0F26 to #04060F with the cobalt glow, text #F2F4FA,
+   secondary #9AA3BC, detail #C6CCDE, links #A9B8FF. */
 
 @font-face { font-family: "Unbounded"; src: url("/assets/fonts/Unbounded-Variable.ttf") format("truetype"); font-weight: 200 900; font-display: swap; }
 @font-face { font-family: "Geist"; src: url("/assets/fonts/Geist-Regular.ttf") format("truetype"); font-weight: 400; font-display: swap; }
